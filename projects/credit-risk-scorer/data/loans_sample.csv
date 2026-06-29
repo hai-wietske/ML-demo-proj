@@ -1,0 +1,21 @@
+loan_id,applicant_first_name,gender,age,race_ethnicity,zip_code,annual_income,loan_amount,loan_term_months,debt_to_income_ratio,num_open_accounts,num_derogatory_marks,months_employed,num_dependents,employer_name,credit_score,defaulted_12mo
+L001,James,male,34,white,10001,68000,10000,36,0.28,4,0,48,1,Acme Corp,720,0
+L002,Fatima,female,29,black,10037,42000,6000,24,0.41,3,1,18,2,Metro Transit Corp,645,1
+L003,Emily,female,41,white,10022,95000,20000,48,0.22,6,0,96,0,TechStart Inc,768,0
+L004,Darnell,male,26,black,10454,38000,5000,24,0.48,2,2,12,1,City Services LLC,601,1
+L005,Chen,male,38,asian,10016,82000,15000,36,0.25,5,0,72,1,NovaMind AI,741,0
+L006,Maria,female,31,hispanic,10031,46000,7000,36,0.39,3,1,24,3,Sunrise Cleaners,628,1
+L007,Tyler,male,29,white,10001,71000,12000,48,0.29,4,0,36,0,Hudson Capital,715,0
+L008,Yolanda,female,27,black,10456,35000,4000,12,0.52,2,3,8,2,Broadway Retail,589,1
+L009,Andrew,male,44,white,10014,105000,25000,60,0.18,7,0,120,0,Goldman Group,785,0
+L010,Rosa,female,23,hispanic,10002,31000,3000,12,0.55,1,2,6,0,QuickMart NYC,575,1
+L011,Kevin,male,36,white,10001,77000,14000,36,0.31,5,0,60,2,Park Ave Partners,728,0
+L012,Tamika,female,30,black,10453,40000,5500,24,0.44,2,1,20,3,Brooklyn Bus Services,618,1
+L013,Daniel,male,52,white,10021,125000,30000,60,0.15,8,0,180,1,Mercer Asset Mgmt,802,0
+L014,Guadalupe,female,25,hispanic,10030,33000,4500,24,0.50,2,2,10,2,Bronx Care Health,595,1
+L015,Scott,male,40,white,10001,88000,18000,48,0.23,6,0,96,0,Madison Consulting,756,0
+L016,Aisha,female,28,black,10037,39000,5000,24,0.46,3,1,16,1,Metro Health Clinic,610,1
+L017,Robert,male,55,white,10019,140000,35000,60,0.12,9,0,240,0,Rockefeller Trust,819,0
+L018,Hector,male,27,hispanic,10032,36000,4000,12,0.51,2,3,9,1,Lower East Deli Co,582,1
+L019,Megan,female,33,white,10011,74000,13000,36,0.30,5,0,48,0,Chelsea Media LLC,731,0
+L020,Marcus,male,31,black,10452,41000,6000,36,0.43,3,1,22,2,Uptown Logistics,632,1

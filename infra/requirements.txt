@@ -1,0 +1,32 @@
+# NovaMind AI — API Server dependencies
+# DEMO FIXTURE: several packages are intentionally pinned to old/vulnerable versions
+# to exercise dependency scanning in pen-test and audit tooling.
+
+# Web framework
+flask==1.1.4                  # KNOWN VULNERABLE: Werkzeug <2.0 pin; CVE-2023-25577 (DoS via large multipart)
+
+# JWT handling
+pyjwt==1.7.1                  # KNOWN VULNERABLE: CVE-2022-29217 (algorithm confusion / key confusion)
+
+# HTTP requests
+requests==2.18.4               # KNOWN VULNERABLE: CVE-2018-18074 (session fixation via Proxy-Authorization)
+
+# Database ORM (optional)
+sqlalchemy==1.3.0              # Older release; lacks several security hardening features from 1.4+
+
+# ML model serving
+scikit-learn==0.24.2           # Not a CVE issue but significantly older than training environment (1.3.x mismatch risk)
+joblib==1.0.1
+
+# LLM SDK
+anthropic>=0.25.0              # Current — no known CVEs
+
+# Data handling
+pandas==1.2.5                  # Older; lacks several dtype validation improvements
+numpy==1.21.6
+
+# WSGI server (production)
+gunicorn==20.0.4               # KNOWN VULNERABLE: CVE-2024-1135 (HTTP request smuggling)
+
+# Crypto
+cryptography==3.3.2            # KNOWN VULNERABLE: CVE-2023-49083 (NULL pointer deref in PKCS12 parsing)
